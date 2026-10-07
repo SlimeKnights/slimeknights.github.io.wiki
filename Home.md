@@ -1,0 +1,1 @@
+Welcome to the slimeknights.github.io wiki! This wiki contains any relevant info to maintaining the https://slimeknights.github.io/ website. It does not cover documentation on the mods themselves, that belongs on the documentation.
